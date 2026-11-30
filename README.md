@@ -294,7 +294,7 @@ The simulator checks whether the sequence ends in the accepting state `Done`.
 ## 👨‍💻 Author
 
 **Aditya Srivastava**
-**Aditya Pachauri**
+ /n **Aditya Pachauri**
 
 ---
 
