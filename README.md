@@ -12,7 +12,7 @@
 
 ## 🌐 Live Demo
 
-🚀 **[Try the Washing Machine FSM Simulator](YOUR-VERCEL-LINK-HERE)**
+🚀 **[Try the Washing Machine FSM Simulator](https://washing-machine-finite-state-machin-smoky.vercel.app/)**
 
 📂 **[View Source Code on GitHub](https://github.com/pachauriaditya/washing-machine-finite-state-machine-fsm-)**
 
